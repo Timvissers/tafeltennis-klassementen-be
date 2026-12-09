@@ -7,6 +7,6 @@
   },
   "license": "Unlicense",
   "devDependencies": {
-    "jest": "^24.9.0"
+    "jest": "^30.5.2"
   }
 }
